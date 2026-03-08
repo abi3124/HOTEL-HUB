@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Mountain Stays</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f5f5f5;
+padding:40px;
+}
+
+.page-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#333;
+}
+
+.hotel-container{
+max-width:1100px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+.hotel-card{
+display:flex;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+.hotel-card img{
+width:320px;
+height:220px;
+object-fit:cover;
+}
+
+.hotel-info{
+padding:20px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hotel-info h2{
+margin-bottom:8px;
+}
+
+.rating{
+color:#f39c12;
+font-weight:bold;
+}
+
+.price{
+font-size:18px;
+font-weight:bold;
+margin:8px 0;
+}
+
+.desc{
+color:#555;
+margin-bottom:15px;
+}
+
+.book-btn{
+background:#222;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+cursor:pointer;
+width: 200px;
+}
+
+.book-btn:hover{
+background:black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 class="page-title">Mountain Stays</h1>
+
+<div class="hotel-container">
+
+<div class="hotel-card">
+
+<img src="assets/m1.jpg">
+
+<div class="hotel-info">
+
+<h2>Alpine View Resort</h2>
+
+<p class="rating">⭐ 4.8 Top Rating</p>
+
+<p class="price">₹4200 / night</p>
+
+<p class="desc">
+Enjoy breathtaking mountain views with cozy cabins and peaceful surroundings.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('Alpine View Resort','assets/m1.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+<div class="hotel-card">
+
+<img src="assets/m2.jpg">
+
+<div class="hotel-info">
+
+<h2>Snow Peak Lodge</h2>
+
+<p class="rating">⭐ 4.7 Top Rating</p>
+
+<p class="price">₹3900 / night</p>
+
+<p class="desc">
+Beautiful mountain lodge offering trekking trails and stunning sunrise views.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('Snow Peak Lodge','assets/m2.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+<div class="hotel-card">
+
+<img src="assets/m3.jpg">
+
+<div class="hotel-info">
+
+<h2>Misty Hill Resort</h2>
+
+<p class="rating">⭐ 4.6 Top Rating</p>
+
+<p class="price">₹3600 / night</p>
+
+<p class="desc">
+Relax in cool mountain weather with luxury cottages and natural scenery.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('Misty Hill Resort','assets/m3.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function bookHotel(name,img){
+
+localStorage.setItem("hotelName",name);
+localStorage.setItem("hotelImg",img);
+
+window.location.href="book.html";
+
+}
+
+</script>
+
+</body>
+</html>

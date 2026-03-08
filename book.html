@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Book Hotel</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f5f5f5;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.booking-card{
+background:white;
+padding:30px;
+border-radius:10px;
+width:400px;
+box-shadow:0 8px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.booking-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#222;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="booking-card">
+
+<img id="hotelImg">
+
+<h2 id="hotelName"></h2>
+
+<input type="date" id="arrival">
+
+<input type="date" id="departure">
+
+<input type="number" placeholder="Guests" id="guests">
+
+<button onclick="pay()">Pay</button>
+
+</div>
+<script>
+document.getElementById("hotelName").innerText =
+localStorage.getItem("hotelName");
+
+document.getElementById("hotelImg").src =
+localStorage.getItem("hotelImg");
+
+function pay(){
+
+let hotel = localStorage.getItem("hotelName");
+
+alert(hotel + " is booked. Thanks for booking!");
+
+}
+
+</script>
+</body>
+
+</html>

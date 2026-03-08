@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Village Homestays</title>
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+
+body{
+background:#f5f5f5;
+padding:40px;
+}
+
+.page-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+}
+
+.hotel-container{
+max-width:1100px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+.hotel-card{
+display:flex;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+.hotel-card img{
+width:320px;
+height:220px;
+object-fit:cover;
+}
+
+.hotel-info{
+padding:20px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.rating{color:#f39c12;font-weight:bold;}
+
+.price{
+font-size:18px;
+font-weight:bold;
+margin:8px 0;
+}
+
+.desc{
+color:#555;
+margin-bottom:15px;
+}
+
+.book-btn{
+background:#222;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+cursor:pointer;
+width: 200px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 class="page-title">Village Homestays</h1>
+
+<div class="hotel-container">
+
+<div class="hotel-card">
+
+<img src="assets/v1.jpg">
+
+<div class="hotel-info">
+
+<h2>Green Farm Homestay</h2>
+
+<p class="rating">⭐ 4.7 Top Rating</p>
+
+<p class="price">₹2500 / night</p>
+
+<p class="desc">
+Peaceful village home stay surrounded by farms and fresh air.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('Green Farm Homestay','assets/v1.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+<div class="hotel-card">
+
+<img src="assets/v2.jpg">
+
+<div class="hotel-info">
+
+<h2>Village Heritage Stay</h2>
+
+<p class="rating">⭐ 4.6 Top Rating</p>
+
+<p class="price">₹2200 / night</p>
+
+<p class="desc">
+Experience traditional village lifestyle with authentic food.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('Village Heritage Stay','assets/v2.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+<div class="hotel-card">
+
+<img src="assets/v3.jpg">
+
+<div class="hotel-info">
+
+<h2>River Side Village Home</h2>
+
+<p class="rating">⭐ 4.8 Top Rating</p>
+
+<p class="price">₹2700 / night</p>
+
+<p class="desc">
+Beautiful countryside stay near river and green landscapes.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('River Side Village Home','assets/v3.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function bookHotel(name,img){
+
+localStorage.setItem("hotelName",name);
+localStorage.setItem("hotelImg",img);
+
+window.location.href="book.html";
+
+}
+
+</script>
+
+</body>
+</html>

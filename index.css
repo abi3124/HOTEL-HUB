@@ -1,0 +1,164 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* HERO */
+
+.hero{
+height:70vh;
+background-image:url("assets/header.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+position:relative;
+}
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.2));
+}
+
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:70px;
+letter-spacing:4px;
+}
+
+.hero p{
+font-size:22px;
+margin-top:10px;
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 40px;
+text-align:center;
+}
+
+h2{
+margin-bottom:40px;
+font-size:32px;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+/* CARDS */
+
+.card{
+position:relative;
+border-radius:12px;
+overflow:hidden;
+cursor:pointer;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.card:hover img{
+transform:scale(1.1);
+}
+
+.card-title{
+position:absolute;
+bottom:0;
+width:100%;
+padding:15px;
+background:rgba(0,0,0,0.6);
+color:white;
+font-size:20px;
+font-weight:bold;
+}
+
+.footer{
+background:#111;
+color:white;
+padding:50px 20px 20px;
+margin-top:60px;
+}
+
+.footer-container{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+max-width:1100px;
+margin:auto;
+}
+
+.footer-box h3{
+margin-bottom:15px;
+}
+
+.footer-box p{
+font-size:14px;
+line-height:1.6;
+}
+
+.footer-box ul{
+list-style:none;
+}
+
+.footer-box ul li{
+margin-bottom:8px;
+}
+
+.footer-box ul li a{
+color:#ddd;
+text-decoration:none;
+}
+
+.footer-box ul li a:hover{
+color:white;
+}
+
+.social-icons a{
+display:block;
+margin-bottom:8px;
+color:#ddd;
+text-decoration:none;
+}
+
+.social-icons a:hover{
+color:white;
+}
+
+.footer-bottom{
+text-align:center;
+margin-top:30px;
+border-top:1px solid #444;
+padding-top:15px;
+font-size:14px;
+}

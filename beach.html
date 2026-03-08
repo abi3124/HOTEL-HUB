@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Beach Resorts</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f5f5f5;
+padding:40px;
+}
+
+.page-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#333;
+}
+
+.hotel-container{
+max-width:1100px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+.hotel-card{
+display:flex;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+.hotel-card img{
+width:320px;
+height:220px;
+object-fit:cover;
+}
+
+.hotel-info{
+padding:20px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hotel-info h2{
+margin-bottom:8px;
+}
+
+.rating{
+color:#f39c12;
+font-weight:bold;
+}
+
+.price{
+font-size:18px;
+font-weight:bold;
+margin:8px 0;
+}
+
+.desc{
+color:#555;
+margin-bottom:15px;
+}
+
+.book-btn{
+background:#222;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+cursor:pointer;
+width: 200px;
+}
+
+.book-btn:hover{
+background:black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 class="page-title">Beach Resorts</h1>
+
+<div class="hotel-container">
+
+<div class="hotel-card">
+
+<img src="assets/b1.jpg">
+
+<div class="hotel-info">
+
+<h2>Ocean Breeze Resort</h2>
+
+<p class="rating">⭐ 4.8 Top Rating</p>
+
+<p class="price">₹5200 / night</p>
+
+<p class="desc">
+Luxury beachfront resort with stunning ocean views and private beach access.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('Ocean Breeze Resort','assets/b1.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+<div class="hotel-card">
+
+<img src="assets/b2.jpg">
+
+<div class="hotel-info">
+
+<h2>Blue Wave Beach Hotel</h2>
+
+<p class="rating">⭐ 4.7 Top Rating</p>
+
+<p class="price">₹4800 / night</p>
+
+<p class="desc">
+Relax by the sea with beautiful sunset views and modern beachside rooms.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('Blue Wave Beach Hotel','assets/b2.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+<div class="hotel-card">
+
+<img src="assets/b3.jpg">
+
+<div class="hotel-info">
+
+<h2>Golden Sand Resort</h2>
+
+<p class="rating">⭐ 4.6 Top Rating</p>
+
+<p class="price">₹4500 / night</p>
+
+<p class="desc">
+Premium beach resort offering swimming pools, seafood dining and sea activities.
+</p>
+
+<button class="book-btn"
+onclick="bookHotel('Golden Sand Resort','assets/b3.jpg')">
+Book Now </button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function bookHotel(name,img){
+
+localStorage.setItem("hotelName",name);
+localStorage.setItem("hotelImg",img);
+
+window.location.href="book.html";
+
+}
+
+</script>
+
+</body>
+</html>
